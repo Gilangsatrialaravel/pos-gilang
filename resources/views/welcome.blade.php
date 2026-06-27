@@ -68,7 +68,7 @@
                 <div class="px-8 pb-8">
                     <div class="border-t border-gray-100 pt-6 text-center">
                         <p class="mb-2 text-sm text-gray-500">Created By</p>
-                        <p class="text-sm font-medium text-blue-600">Rasya Razaqa Setiawan</p>
+                        <p class="text-sm font-medium text-blue-600">gilang</p>
                     </div>
                 </div>
             </div>
